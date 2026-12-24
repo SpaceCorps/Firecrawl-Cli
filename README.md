@@ -1,17 +1,21 @@
-# Firecrawl CLI
+# Firecrawl CLI: web scraping and crawling from your terminal
+
+[![Firecrawl CLI: web scraping and crawling from your terminal](docs/og-image.png)](https://spacecorps.github.io/Firecrawl-Cli/)
 
 [![Release](https://img.shields.io/github/v/release/SpaceCorps/Firecrawl-Cli?color=orange&label=version)](https://github.com/SpaceCorps/Firecrawl-Cli/releases/latest)
 [![CI](https://github.com/SpaceCorps/Firecrawl-Cli/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/Firecrawl-Cli/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-online-success)](https://spacecorps.github.io/Firecrawl-Cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A blazing fast, native command-line tool and agent interface for the [Firecrawl](https://firecrawl.dev) web scraping and crawling API (v2). Built in Rust for developers and autonomous AI workflows.
+**Firecrawl CLI** is a command-line client for the [Firecrawl](https://firecrawl.dev) v2 API. Scrape a page to Markdown, crawl a whole site, map its URLs and search the web, from a shell, a script or an AI agent. It is one native Rust binary with YAML or JSON output.
+
+[Install](#installation) · [Quickstart](#quickstart) · [Commands](#command-reference) · [Documentation](https://spacecorps.github.io/Firecrawl-Cli/) · [AI agent guide](https://spacecorps.github.io/Firecrawl-Cli/llms.txt)
 
 ---
 
 ## Highlights
 
-- ⚡ **Sub-5ms Startup**: Compiled as a standalone native binary with zero runtime dependencies. Executes in ~1–3 ms with no runtime startup delay.
+- ⚡ **Single Native Binary**: Written in Rust, with no .NET, Node.js or Python runtime to install.
 - 🔐 **OS Keystore Integration**: Store and manage API keys securely in your host operating system vault (macOS Keychain, Linux Secret Service, Windows DPAPI) via `firecrawl login` or `firecrawl accounts add`.
 - 🌐 **Complete Firecrawl v2 API Surface**: Full coverage for single-page scraping (`scrape`), asynchronous multi-page crawling (`crawl start`, `status`, `cancel`), sitemap mapping (`map`), and web search (`search`).
 - 🤖 **AI Agent Native**: Clean YAML default output for human and LLM terminal inspection, deterministic `--json` mode for agent loops and `jq`, and structured error envelopes on `stderr`.
@@ -140,6 +144,19 @@ firecrawl search "Rust 2024 edition features" --limit 5 --formats markdown
 | `5` | `rate_limited` | Rate limit or credit quota exceeded |
 | `6` | `invalid_input` | Parameter or validation error |
 | `7` | `no_account` | No account or API key configured |
+
+---
+
+## More SpaceCorps tools
+
+| Tool | What it does |
+|:---|:---|
+| [Exa CLI](https://github.com/SpaceCorps/Exa-Cli) | Neural search and web retrieval with the Exa API. |
+| [Reddit CLI](https://github.com/SpaceCorps/Reddit-Cli) | Search and scrape Reddit communities, posts and comments via Apify. |
+| [YouTube CLI](https://github.com/SpaceCorps/Youtube-Cli) | Videos, channels, playlists and search results via Apify. |
+| [Tic CLI](https://github.com/SpaceCorps/Tic-Cli) | Swedish company, debtor, vehicle and bankruptcy data from TIC. |
+
+See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [SpaceCorps](https://spacecorps.tech), the team behind the [Space3d](https://github.com/SpaceCorps/Space3d) game engine and the space MMO [SpaceCorps 2027](https://play.spacecorps.tech/).
 
 ---
 
